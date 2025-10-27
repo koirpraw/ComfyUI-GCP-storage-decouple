@@ -136,6 +136,8 @@ gsutil -m cp -r ./models/* gs://your-bucket-name/models/
 ```bash
 python selective_python.py --source ./models/checkpoints/<safetensor model file> --destination gs://your-bucket-name/models/
 
+```
+
 ## Configuration
 
 ### Environment Variables

@@ -1,3 +1,9 @@
 # cache
 .cache/
 __pycache__/
+
+
+#env files
+*.env
+*.env.*
+*.confyui-gcp.env

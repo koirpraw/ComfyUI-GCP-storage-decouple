@@ -125,6 +125,17 @@ Use the custom nodes for explicit control:
 - List files in Cloud Storage buckets
 - Browse available models and assets
 
+#### Transfering existing model file to GCP Cloud Storage
+- Use `gsutil` command line tool to upload existing model files to your Cloud Storage bucket.
+
+```bash
+gsutil -m cp -r ./models/* gs://your-bucket-name/models/
+```
+- You can also use the python script to handle selective migrate of model files when transferring larger number of model files. Due to large size of model files, it is recommended to use `gsutil` command line tool for faster transfer.
+- To migrate the model file with selective_python.py script, run the following command:
+```bash
+python selective_python.py --source ./models/checkpoints/<safetensor model file> --destination gs://your-bucket-name/models/
+
 ## Configuration
 
 ### Environment Variables
